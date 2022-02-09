@@ -1,6 +1,6 @@
 Alarm.com allows users to enable two-factor authentication (2FA) on their accounts for added security. Users who have enabled this (or were forced to if using ADT) can opt to receive a code via text or email when signing in.
 
-Unfortunately, Alarm.com doesn't allow the use of things such as app passwords, meaning we need to work around this if you want to use your account with the plugin. **As of 1.7.2-4 (currently in the beta branch), we support 2FA**. You'll need to get a code from the Alarm.com website using a browser and then input it into the plugin using the UI or manually. Here's how:
+Unfortunately, Alarm.com doesn't allow the use of things such as app passwords, meaning we need to work around this if you want to use your account with the plugin. **As of 1.7.2-4, we support 2FA**. You'll need to get a code from the Alarm.com website using a browser and then input it into the plugin using the UI or manually. Here's how:
 
 # Step 1: Getting the code
 1. Head to the [Alarm.com website](https://alarm.com). Login if you're not already. You should be at your homes main page.
