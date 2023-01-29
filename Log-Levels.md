@@ -7,7 +7,7 @@ Should only be called when something has caused enough of an issue to prevent th
 Something has happened which causes behavior not expected by the user
 
 # Info
-Information useful for those of us who want to know what's happening with out setup
+Information useful for those of us who want to know what's happening with our setup
 
 # Debug
 Information which would be considered spam unless you're trying to debug something
