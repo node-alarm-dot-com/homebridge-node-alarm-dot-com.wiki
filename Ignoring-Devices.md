@@ -8,6 +8,8 @@ This plugin is compatible with Homebridge UI X's config schemas, giving users an
 2. Find your `Homebridge Node Alarm Dot Com` plugin and click on "Settings".
 3. At the bottom of the settings window, you will see a section for "Ignored Devices". Enter the ID of the device you would like to ignore here. Each entry in the list should have a single ID.
   * You can add more ignored devices by clicking "ADD IGNORED DEVICE", and you can remove an ignored device from the list by clicking on the `X` in the top right of an entry.
+<img width="832" alt="homebridge-config" src="https://github.com/node-alarm-dot-com/homebridge-node-alarm-dot-com/assets/6013163/d9d26d38-6e2e-4d95-952f-1d2e78329f0e">
+
 4. Click "Save" and restart Homebridge to make sure your new config takes effect.
 
 ## Editing the config manually
