@@ -7,3 +7,6 @@ Enable two-factor on your account and follow the link above to get the plugin wo
 ## I'm having an issue getting this plugin to work with Telus Security
 See this issue for some information on getting this plugin working with Telus Security:
 https://github.com/node-alarm-dot-com/homebridge-node-alarm-dot-com/issues/125
+
+## Some of my sensors say they are triggered (doors open, smoke detected, etc) when they are not. Why is this?
+It appears that this can happen when you have sensors that are not monitored. This may appear as "monitored" in the customer portal, or "activity monitoring" in the technician portal. Alarm.com will return these sensors to us, but the state is not correct since they are not being monitored. A future version of the plugin will likely ignore these sensors.
